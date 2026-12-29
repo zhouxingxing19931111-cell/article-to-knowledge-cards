@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Knowledge Cards"
+  short_description: "Turn source articles into study cards"
+  default_prompt: "Use $make-knowledge-cards to turn this article into study cards."
